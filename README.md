@@ -17,30 +17,19 @@ A Cisco Packet Tracer simulation that combines two separate school networks into
 
 ## Before and after
 
-**Before:** Two separate networks. A sanitized topology screenshot will be added after review.
+### Phase 1 — Existing network discovery
 
-**After:** One campus network. The conceptual design below illustrates the proposed redundant core and access-layer layout.
+Two independent school networks were documented and rebuilt in Packet Tracer for the assessment.
 
-```mermaid
-flowchart TD
-    ISP[Internet provider] --> R1[Router 1]
-    ISP --> R2[Router 2]
-    R1 --> C1[Core switch 1]
-    R1 --> C2[Core switch 2]
-    R2 --> C1
-    R2 --> C2
-    C1 <-->|EtherChannel| C2
-    C1 --> A1[Offices and library]
-    C2 --> A1
-    C1 --> A2[Computer lab A]
-    C2 --> A2
-    C1 --> A3[Computer lab B]
-    C2 --> A3
-    C1 --> A4[Computer lab C]
-    C2 --> A4
-    C1 --> A5[Wireless access points]
-    C2 --> A5
-```
+![Before topology — two separate networks](images/before.svg)
+
+### Phase 2 — Proposed campus network redesign
+
+The proposed simulation combines the networks using dual routers, redundant Layer 3 core switches, and five access switches.
+
+![After topology — unified campus network](images/after.svg)
+
+*Both diagrams are simplified, anonymized redraws of the supplied project presentation, not physical network maps.*
 
 ## What we built
 
@@ -99,7 +88,7 @@ The assessment, edge routing, and overall design were completed with my groupmat
 | --- | --- |
 | `campus-network-redesign.pkt` | Pending review for sensitive information |
 | `configs/` | Sanitized router and switch configurations to add |
-| `images/` | Sanitized topology screenshots to add |
+| `images/` | [Before and after topology diagrams](images/) |
 | `verification/` | Verified test screenshots to add |
 
 The school's name and identifying details have been removed. The equipment count and VLAN plan are based on the supplied project documentation.
