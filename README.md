@@ -86,7 +86,7 @@ The assessment, edge routing, and overall design were completed with my groupmat
 
 | Planned file or folder | Status |
 | --- | --- |
-| `campus-network-redesign.pkt` | Pending review for sensitive information |
+| `campus-network-redesign.pkt` | (redesign Topology/) |
 | `configs/` | Sanitized router and switch configurations to add |
 | `images/` | [Before and after topology diagrams](images/) |
 | `verification/` | Verified test screenshots to add |
